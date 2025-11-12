@@ -1,0 +1,42 @@
+type: collection.insomnia.rest/5.0
+name: My first collection
+meta:
+  id: wrk_ec672a536ec84ed1a1db095469bd8ed3
+  created: 1762906959286
+  modified: 1762906959286
+  description: ""
+collection:
+  - url: http://localhost:8080
+    name: My first request
+    meta:
+      id: req_d1f687569d00406989d34d13b35dc04e
+      created: 1762906959321
+      modified: 1762906980900
+      isPrivate: false
+      description: ""
+      sortKey: -1762906959321
+    method: GET
+    headers:
+      - name: User-Agent
+        value: insomnia/12.0.0
+    settings:
+      renderRequestBody: true
+      encodeUrl: true
+      followRedirects: global
+      cookies:
+        send: true
+        store: true
+      rebuildPath: true
+cookieJar:
+  name: Default Jar
+  meta:
+    id: jar_2debcb3f5243309e00716b14f3a934708c312104
+    created: 1762906959306
+    modified: 1762906959306
+environments:
+  name: Base Environment
+  meta:
+    id: env_2debcb3f5243309e00716b14f3a934708c312104
+    created: 1762906959301
+    modified: 1762906959301
+    isPrivate: false

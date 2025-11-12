@@ -1,0 +1,20 @@
+type: collection.insomnia.rest/5.0
+name: calipet
+meta:
+  id: wrk_a2e9fc8e3475483f8f09c510f134cefd
+  created: 1718463883298
+  modified: 1731248721922
+  description: ""
+cookieJar:
+  name: Default Jar
+  meta:
+    id: jar_182d075370c4ae14d65dc5f9338a44f34f9aa756
+    created: 1731248721961
+    modified: 1731248721961
+environments:
+  name: Base Environment
+  meta:
+    id: env_182d075370c4ae14d65dc5f9338a44f34f9aa756
+    created: 1718463883300
+    modified: 1731248721919
+    isPrivate: false

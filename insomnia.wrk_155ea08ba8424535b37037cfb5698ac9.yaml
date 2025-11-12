@@ -1,0 +1,47 @@
+type: collection.insomnia.rest/5.0
+name: My first collection
+meta:
+  id: wrk_155ea08ba8424535b37037cfb5698ac9
+  created: 1759459483061
+  modified: 1759459483061
+  description: ""
+collection:
+  - url: http://localhost:8081/funcionario/4
+    name: My first request
+    meta:
+      id: req_a8c77fbeb86346a8b6e7fab04ac3b183
+      created: 1759459483248
+      modified: 1759549102567
+      isPrivate: false
+      description: ""
+      sortKey: -1759459483248
+    method: DELETE
+    body:
+      mimeType: application/json
+      text: ""
+    headers:
+      - name: Content-Type
+        value: application/json
+      - name: User-Agent
+        value: insomnia/11.6.1
+    settings:
+      renderRequestBody: true
+      encodeUrl: true
+      followRedirects: global
+      cookies:
+        send: true
+        store: true
+      rebuildPath: true
+cookieJar:
+  name: Default Jar
+  meta:
+    id: jar_135f09f05257c25a09d1c35bc9e86fe7544696b8
+    created: 1759459483075
+    modified: 1759459483075
+environments:
+  name: Base Environment
+  meta:
+    id: env_135f09f05257c25a09d1c35bc9e86fe7544696b8
+    created: 1759459483070
+    modified: 1759459483070
+    isPrivate: false

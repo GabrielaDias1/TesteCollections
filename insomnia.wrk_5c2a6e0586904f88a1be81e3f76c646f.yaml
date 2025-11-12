@@ -1,0 +1,66 @@
+type: collection.insomnia.rest/5.0
+name: API GEMINI
+meta:
+  id: wrk_5c2a6e0586904f88a1be81e3f76c646f
+  created: 1731248780228
+  modified: 1731248780228
+  description: ""
+collection:
+  - url: http://localhost:3003/api/consultar
+    name: New Request
+    meta:
+      id: req_3ebb10f9eab04c20a91ba889216e4505
+      created: 1731248824906
+      modified: 1731959715196
+      isPrivate: false
+      description: ""
+      sortKey: -1731248824906
+    method: GET
+    body:
+      mimeType: application/json
+      text: ""
+    headers:
+      - name: Content-Type
+        value: application/json
+        id: pair_f09b45f1097e48f0b0ab2779879539b3
+      - name: User-Agent
+        value: insomnia/10.1.1
+        id: pair_343304ed3e58495daf1f50851744d662
+      - id: pair_e09fcb4708344b81b8dce293b97db825
+        name: Authorization
+        value: AIzaSyCQEAdKXFze_wSiQJLSekpQWRe6PO6T_Uk
+        description: ""
+        disabled: false
+      - id: pair_e36207ad272a4878ab45aee68ce9be82
+        name: ""
+        value: ""
+        description: ""
+        disabled: false
+    settings:
+      renderRequestBody: true
+      encodeUrl: true
+      followRedirects: global
+      cookies:
+        send: true
+        store: true
+      rebuildPath: true
+  - name: Api Golang Funcionarios
+    meta:
+      id: fld_f5df35cfff344445a876f1f3c198168e
+      created: 1759459345123
+      modified: 1759459345123
+      sortKey: -1759459345123
+      description: ""
+cookieJar:
+  name: Default Jar
+  meta:
+    id: jar_3a76f63f9e71fb9d29e0349df3ab2a0fae4f2b23
+    created: 1731248780250
+    modified: 1731248780250
+environments:
+  name: Base Environment
+  meta:
+    id: env_3a76f63f9e71fb9d29e0349df3ab2a0fae4f2b23
+    created: 1731248780246
+    modified: 1731248780246
+    isPrivate: false

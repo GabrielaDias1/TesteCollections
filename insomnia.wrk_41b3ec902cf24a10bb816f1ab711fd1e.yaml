@@ -1,0 +1,42 @@
+type: collection.insomnia.rest/5.0
+name: Minha Aplicação
+meta:
+  id: wrk_41b3ec902cf24a10bb816f1ab711fd1e
+  created: 1750126350826
+  modified: 1750126350826
+  description: ""
+collection:
+  - url: ""
+    name: New Request
+    meta:
+      id: req_886b0aa301814b3789fe3ff6ed478ecf
+      created: 1759459318707
+      modified: 1759459318707
+      isPrivate: false
+      description: ""
+      sortKey: -1759459318707
+    method: GET
+    headers:
+      - name: User-Agent
+        value: insomnia/11.6.1
+    settings:
+      renderRequestBody: true
+      encodeUrl: true
+      followRedirects: global
+      cookies:
+        send: true
+        store: true
+      rebuildPath: true
+cookieJar:
+  name: Default Jar
+  meta:
+    id: jar_fec42a9001802008cb2ebad4975345ab453f1aaf
+    created: 1750126350835
+    modified: 1750126350835
+environments:
+  name: Base Environment
+  meta:
+    id: env_fec42a9001802008cb2ebad4975345ab453f1aaf
+    created: 1750126350831
+    modified: 1750126350831
+    isPrivate: false

@@ -1,0 +1,66 @@
+type: collection.insomnia.rest/5.0
+name: projeto a3
+meta:
+  id: wrk_cbabf02e329f441c952777fcc0bb56bb
+  created: 1731249481413
+  modified: 1731249481413
+  description: ""
+collection:
+  - url: http://localhost:5000/api/calculo-nutricional
+    name: New Request
+    meta:
+      id: req_918ad7a4b6304411965ea45636f8cb2e
+      created: 1731249488230
+      modified: 1731364878189
+      isPrivate: false
+      description: ""
+      sortKey: -1731249488230
+    method: POST
+    body:
+      mimeType: application/json
+      text: |+
+        {
+          "peso": 70,
+          "altura": 175,
+          "idade": 25,
+          "sexo": "masculino",
+          "objetivo": "Ganho de massa",
+          "atividade_fisica": "Moderada",
+          "proteinas": 150,
+          "carboidratos": 300,
+          "gorduras": 80
+        }
+
+    headers:
+      - name: Contepair_2aaaf038c0f749d293804edf2ae4cb77nt-Type
+        value: application/json
+        id: pair_2aaaf038c0f749d293804edf2ae4cb77
+      - name: User-Agent
+        value: insomnia/10.1.1
+        id: pair_3fd4a3880d2944669abf13fff2fbf4f7
+      - id: pair_2d099b5d7dee4b12af0947efe9d3c359
+        name: Authorization
+        value: AIzaSyCQEAdKXFze_wSiQJLSekpQWRe6PO6T_Uk
+        description: ""
+        disabled: false
+    settings:
+      renderRequestBody: true
+      encodeUrl: true
+      followRedirects: global
+      cookies:
+        send: true
+        store: true
+      rebuildPath: true
+cookieJar:
+  name: Default Jar
+  meta:
+    id: jar_b2889c0e679e2afb82ace19b45d3f13f0d5a41b2
+    created: 1731249481421
+    modified: 1731249481421
+environments:
+  name: Base Environment
+  meta:
+    id: env_b2889c0e679e2afb82ace19b45d3f13f0d5a41b2
+    created: 1731249481417
+    modified: 1731249481417
+    isPrivate: false
